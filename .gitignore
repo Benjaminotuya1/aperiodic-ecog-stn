@@ -1,0 +1,5 @@
+﻿*.eeg
+*.mat
+__pycache__/
+*.docx
+
